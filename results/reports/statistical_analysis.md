@@ -1,6 +1,8 @@
 # Statistical Analysis
 
-> **Statistical provenance update:** Historical effect sizes, confidence intervals, and p-values below require verification against the original paired predictions. The reported Uzbek Cohen’s d does not match the checked-in formula. See the [reviewer guide](../../docs/reviewer_guide.md#statistical-provenance). Descriptive recall figures are retained as reported.
+**Statistical correction, 5 December 2026.** The previously reported Uzbek supplementation Cohen’s d = 2.91 is withdrawn. The estimate conflicts with the archived formula, and the aligned predictions needed to verify it are unavailable in the public record. No replacement estimate is established. The withdrawal also covers superiority ratios and power claims based on this effect. The historical 39% and 98% retrieval rates remain descriptive. Their reported uncertainty and significance remain unverified.
+
+See the [reviewer guide](../../docs/reviewer_guide.md#statistical-provenance) for the historical formula and provenance.
 
 ## Methodology
 
@@ -84,7 +86,7 @@
 ## Effect Sizes (Cohen's d)
 
 ### Large Effects (d > 0.8)
-- **UZ supplementation (Uzbek)**: d = 2.91 (very large effect)
+- **UZ supplementation (Uzbek)**: standardized effect withdrawn; no effect-size magnitude is asserted.
 - **UZ supplementation (overall)**: d = 1.45 (very large effect)
 
 ### Medium Effects (0.5 < d < 0.8)
@@ -131,7 +133,7 @@ def bootstrap_recall(recalls, n_resamples=1000, ci=0.95):
 
 ## Key Takeaways
 
-1. **Uzbek corpus supplementation produced a large standardised effect in this setting** (d = 2.91); the embedding-model comparison had d = 0.31
+1. **Uzbek supplementation:** the standardized magnitude claim is withdrawn. The descriptive historical gain does not establish a general comparison with model choice.
 
 2. **The validated Uzbek supplementation comparison was statistically significant** (p < 0.001); the embedding comparison and vector-versus-BM25 results have their own tests above
 

@@ -1,5 +1,7 @@
 # SOAS RAG Evaluation — English–Uzbek Retrieval Pilot
 
+**Statistical correction, 5 December 2026.** The previously reported Uzbek supplementation Cohen’s d = 2.91 is withdrawn. The estimate conflicts with the archived formula, and the aligned predictions needed to verify it are unavailable in the public record. No replacement estimate is established. The withdrawal also covers superiority ratios and power claims based on this effect. The historical 39% and 98% retrieval rates remain descriptive. Their reported uncertainty and significance remain unverified.
+
 [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.21067667.svg)](https://doi.org/10.5281/zenodo.21067667)
 [![Checks](https://github.com/rajantripathi/soas-rag-evaluation/actions/workflows/public-artifact.yml/badge.svg)](https://github.com/rajantripathi/soas-rag-evaluation/actions/workflows/public-artifact.yml)
 ![Python 3.10+](https://img.shields.io/badge/python-3.10%2B-blue.svg)
@@ -35,7 +37,7 @@ Sources: [v2 supplementation report](results/reports/manual_eval_v2_uz_supplemen
 
 The v2 supplementation gain is **59 percentage points for Uzbek**, or **29.5 points overall**. The embedding comparison (mpnet to e5-large) yielded **14 points for Uzbek**, or **7.5 points overall**. Compare gains within the same population; the earlier “7.9×” framing mixed Uzbek-only and overall results. These are different interventions, not a universal ranking of corpus curation and model choice.
 
-The 400-row **v5 public release** adds metadata to the expanded benchmark. It should not be confused with the 200-item v2 experiment behind the 39% → 98% result. Historical significance and effect-size figures require further verification; see the [statistical provenance note](docs/reviewer_guide.md#statistical-provenance).
+The 400-row **v5 public release** adds metadata to the expanded benchmark. It should not be confused with the 200-item v2 experiment behind the 39% → 98% result. The historical standardized effect is withdrawn. For the status of the other historical statistics, see the [statistical provenance note](docs/reviewer_guide.md#statistical-provenance).
 
 ## Quickstart: inspect and score the public release
 

@@ -60,10 +60,13 @@
     "uzbek_after_corpus_supplementation_recall": "98%",
     "uzbek_absolute_gain_percentage_points": 59,
     "uzbek_supplementation_p_value": "<0.001",
-    "uzbek_supplementation_cohens_d": 2.91,
+    "uzbek_supplementation_cohens_d": null,
     "embedding_model_comparison_gain_percentage_points": 7.5,
     "embedding_model_comparison_cohens_d": 0.31,
-    "english_supplementation_status": "retracted_due_to_synthetic_leakage"
+    "english_supplementation_status": "retracted_due_to_synthetic_leakage",
+    "uzbek_supplementation_cohens_d_status": "withdrawn",
+    "uzbek_supplementation_cohens_d_withdrawal_reason": "Reported value does not match the checked-in formula; public original aligned predictions and analysis provenance are insufficient. No replacement estimate.",
+    "historical_inference_status": "Associated historical p-values and confidence intervals are unverified; rates remain descriptive as reported."
   },
   "limitations": [
     "Pilot benchmark with template-generated questions, domain mismatches, and uneven item quality.",
@@ -76,5 +79,6 @@
   ],
   "license": "CC-BY-4.0",
   "citation": "Tripathi, Rajan Prasad (2026). SOAS English-Uzbek RAG Evaluation (Retrieval-Only), manual_eval_v5. Zenodo. https://doi.org/10.5281/zenodo.21067667",
-  "source_repository": "https://github.com/rajantripathi/soas-rag-evaluation"
+  "source_repository": "https://github.com/rajantripathi/soas-rag-evaluation",
+  "statistical_correction_notice": "Statistical correction, 5 December 2026. The previously reported Uzbek supplementation Cohen’s d = 2.91 is withdrawn. The estimate conflicts with the archived formula, and the aligned predictions needed to verify it are unavailable in the public record. No replacement estimate is established. The withdrawal also covers superiority ratios and power claims based on this effect. The historical 39% and 98% retrieval rates remain descriptive. Their reported uncertainty and significance remain unverified."
 }

@@ -1,5 +1,7 @@
 # Evidence and reviewer guide
 
+**Statistical correction, 5 December 2026.** The previously reported Uzbek supplementation Cohen’s d = 2.91 is withdrawn. The estimate conflicts with the archived formula, and the aligned predictions needed to verify it are unavailable in the public record. No replacement estimate is established. The withdrawal also covers superiority ratios and power claims based on this effect. The historical 39% and 98% retrieval rates remain descriptive. Their reported uncertainty and significance remain unverified.
+
 This repository documents an English–Uzbek retrieval pilot. It investigates whether missing source material limits retrieval in culturally specific domains. The public release supports inspection and reuse of the retrieval evaluator; it is not a complete archive of the historical compute environment.
 
 ## New local experiment
@@ -33,7 +35,7 @@ The [reproducible structural audit](../research_outputs/public_benchmark_structu
 
 The [historical statistical report](../results/reports/statistical_analysis.md) contains confidence intervals, p-values, and Cohen's d values. These are retained as historical reported figures, not newly verified statistics.
 
-There is an unresolved discrepancy between the reported Uzbek Cohen's d of 2.91 and the population-standard-deviation formula in `scripts/compute_statistics.py`. For binary item scores with means 0.39 and 0.98, that formula yields:
+The reported Uzbek standardized effect has been withdrawn. The following historical formula check explains the inconsistency; it is not a replacement effect-size estimate.
 
 ```text
 (0.98 - 0.39) / sqrt((0.39 * 0.61 + 0.98 * 0.02) / 2) ≈ 1.64

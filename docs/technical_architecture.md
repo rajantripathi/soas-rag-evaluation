@@ -1,6 +1,8 @@
 # Technical Architecture
 
-> **Statistical provenance update:** Historical effect sizes, confidence intervals, and p-values below require verification against the original paired predictions. The reported Uzbek Cohen’s d does not match the checked-in formula. See the [reviewer guide](reviewer_guide.md#statistical-provenance). Descriptive recall figures are retained as reported.
+**Statistical correction, 5 December 2026.** The previously reported Uzbek supplementation Cohen’s d = 2.91 is withdrawn. The estimate conflicts with the archived formula, and the aligned predictions needed to verify it are unavailable in the public record. No replacement estimate is established. The withdrawal also covers superiority ratios and power claims based on this effect. The historical 39% and 98% retrieval rates remain descriptive. Their reported uncertainty and significance remain unverified.
+
+See the [reviewer guide](reviewer_guide.md#statistical-provenance) for the historical formula and provenance.
 
 ## Purpose
 
@@ -8,7 +10,7 @@ This repository implements a bilingual RAG evaluation pipeline for culturally gr
 
 > When retrieval fails for culturally grounded multilingual questions, is the main bottleneck the retrieval model or the availability of the right source documents?
 
-The validated result is that targeted Uzbek corpus supplementation improved retrieval recall from 39% to 98% (59 percentage points; *p* < 0.001; Cohen's *d* = 2.91). The compared embedding models differed by 7.5 percentage points overall (Cohen's *d* = 0.31).
+The historical reported result is that targeted Uzbek corpus supplementation improved retrieval recall from 39% to 98% (59 percentage points; *p* < 0.001; standardized effect withdrawn). The compared embedding models differed by 7.5 percentage points overall (Cohen's *d* = 0.31).
 
 ## Main Components
 
@@ -107,7 +109,7 @@ The strongest validated result is the Uzbek supplement v2 improvement:
 
 - Uzbek baseline recall: `0.3900`
 - Uzbek recall after supplement v2: `0.9800`
-- Cohen's d: `2.91`
+- Cohen's d: withdrawn; no replacement standardized estimate.
 
 ## Reproducibility Controls
 

@@ -28,7 +28,9 @@ configs:
 
 # SOAS English-Uzbek Retrieval Pilot
 
-> **Statistical provenance update:** Historical effect sizes, confidence intervals, and p-values below require verification against the original paired predictions. The reported Uzbek Cohen’s d does not match the checked-in formula. See the [reviewer guide](../docs/reviewer_guide.md#statistical-provenance). Descriptive recall figures are retained as reported.
+**Statistical correction, 5 December 2026.** The previously reported Uzbek supplementation Cohen’s d = 2.91 is withdrawn. The estimate conflicts with the archived formula, and the aligned predictions needed to verify it are unavailable in the public record. No replacement estimate is established. The withdrawal also covers superiority ratios and power claims based on this effect. The historical 39% and 98% retrieval rates remain descriptive. Their reported uncertainty and significance remain unverified.
+
+See the [reviewer guide](../docs/reviewer_guide.md#statistical-provenance) for the historical formula and provenance.
 
 ## Dataset Summary
 
@@ -184,7 +186,7 @@ Validated retrieval-side results from the repository:
 Careful interpretation:
 
 - On this English-Uzbek evaluation set, corpus coverage and curation had a larger observed effect than embedding-model variation.
-- The validated Uzbek supplementation effect was 59 percentage points, from 39% to 98% (*p* < 0.001; Cohen's *d* = 2.91).
+- The historical reported Uzbek supplementation gain was 59 percentage points, from 39% to 98% (*p* < 0.001; standardized effect withdrawn).
 - The observed overall recall difference between the compared embedding models was 7.5 percentage points (Cohen's *d* = 0.31).
 - Within the same population, reported supplementation gains were 29.5 percentage points overall and 59 points for Uzbek; embedding-model gains were 7.5 points overall and 14 points for Uzbek.
 - The result is retrieval-side evidence; it does not establish final generated-answer quality.

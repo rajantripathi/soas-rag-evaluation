@@ -1,6 +1,8 @@
 # Concept Note
 
-> **Statistical provenance update:** Historical effect sizes, confidence intervals, and p-values below require verification against the original paired predictions. The reported Uzbek Cohen’s d does not match the checked-in formula. See the [reviewer guide](../docs/reviewer_guide.md#statistical-provenance). Descriptive recall figures are retained as reported.
+**Statistical correction, 5 December 2026.** The previously reported Uzbek supplementation Cohen’s d = 2.91 is withdrawn. The estimate conflicts with the archived formula, and the aligned predictions needed to verify it are unavailable in the public record. No replacement estimate is established. The withdrawal also covers superiority ratios and power claims based on this effect. The historical 39% and 98% retrieval rates remain descriptive. Their reported uncertainty and significance remain unverified.
+
+See the [reviewer guide](../docs/reviewer_guide.md#statistical-provenance) for the historical formula and provenance.
 
 ## Title
 Corpus Coverage in an English-Uzbek Retrieval Evaluation
@@ -81,7 +83,7 @@ Under the final `manual_eval_v4` best setup, recall@k was:
 - English: `0.6300`
 - Uzbek: `0.9600`
 
-The key point is not just that performance improved, but how it improved in this setting. Chunking changes were small. The compared embedding models differed by 7.5 percentage points overall. Hybrid retrieval did not surpass vector retrieval. Adding missing Uzbek source material produced a 59-percentage-point gain in Uzbek recall (39% to 98%, *p* < 0.001; Cohen's *d* = 2.91).
+The key point is not just that performance improved, but how it improved in this setting. Chunking changes were small. The compared embedding models differed by 7.5 percentage points overall. Hybrid retrieval did not surpass vector retrieval. Adding missing Uzbek source material produced a 59-percentage-point gain in Uzbek recall (39% to 98%, *p* < 0.001; standardized effect withdrawn).
 
 ## Implications
 The project suggests that culturally grounded AI evaluation should foreground knowledge source coverage. A multilingual model cannot ground answers in documents that are not present. This is especially important for underrepresented languages and domains where institutional, historical, or cultural knowledge may not appear in generic retrieval corpora at sufficient density.

@@ -1,6 +1,8 @@
 # English-Uzbek Retrieval Evaluation: Project Synthesis
 
-> **Statistical provenance update:** Historical effect sizes, confidence intervals, and p-values below require verification against the original paired predictions. The reported Uzbek Cohen’s d does not match the checked-in formula. See the [reviewer guide](reviewer_guide.md#statistical-provenance). Descriptive recall figures are retained as reported.
+**Statistical correction, 5 December 2026.** The previously reported Uzbek supplementation Cohen’s d = 2.91 is withdrawn. The estimate conflicts with the archived formula, and the aligned predictions needed to verify it are unavailable in the public record. No replacement estimate is established. The withdrawal also covers superiority ratios and power claims based on this effect. The historical 39% and 98% retrieval rates remain descriptive. Their reported uncertainty and significance remain unverified.
+
+See the [reviewer guide](reviewer_guide.md#statistical-provenance) for the historical formula and provenance.
 
 ## Project Scope
 This project built a reproducible multilingual RAG evaluation pipeline on Isambard for English and Uzbek, with a primary focus on culturally grounded retrieval quality. The experimental sequence covered:
@@ -13,7 +15,7 @@ This project built a reproducible multilingual RAG evaluation pipeline on Isamba
 - hybrid lexical plus vector retrieval
 - benchmark expansion from `manual_eval_v2` to `manual_eval_v4`
 
-The central validated result is that targeted Uzbek corpus supplementation increased retrieval recall from 39% to 98% (59 percentage points; *p* < 0.001; Cohen's *d* = 2.91). The compared embedding models differed by 7.5 percentage points overall (Cohen's *d* = 0.31). These results concern this retrieval setting and not generated-answer quality.
+The historical descriptive result is that targeted Uzbek corpus supplementation increased retrieval recall from 39% to 98% (59 percentage points; *p* < 0.001; standardized effect withdrawn). The compared embedding models differed by 7.5 percentage points overall (Cohen's *d* = 0.31). These results concern this retrieval setting and not generated-answer quality.
 
 ## Experimental Summary
 Two benchmark phases were used:

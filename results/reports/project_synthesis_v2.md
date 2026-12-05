@@ -1,6 +1,8 @@
 # Culturally Grounded Multilingual RAG Evaluation: Project Synthesis V2
 
-> **Statistical provenance update:** Historical effect sizes, confidence intervals, and p-values below require verification against the original paired predictions. The reported Uzbek Cohen’s d does not match the checked-in formula. See the [reviewer guide](../../docs/reviewer_guide.md#statistical-provenance). Descriptive recall figures are retained as reported.
+**Statistical correction, 5 December 2026.** The previously reported Uzbek supplementation Cohen’s d = 2.91 is withdrawn. The estimate conflicts with the archived formula, and the aligned predictions needed to verify it are unavailable in the public record. No replacement estimate is established. The withdrawal also covers superiority ratios and power claims based on this effect. The historical 39% and 98% retrieval rates remain descriptive. Their reported uncertainty and significance remain unverified.
+
+See the [reviewer guide](../../docs/reviewer_guide.md#statistical-provenance) for the historical formula and provenance.
 
 ---
 ## ⚠️ PARTIAL RETRACTION: English Supplement Results Invalid (March 2026)
@@ -17,13 +19,13 @@
 
 ## Executive Summary
 
-This project reports evidence from a 400-row pilot bilingual retrieval benchmark in English and Uzbek across governance, history, institutions, and culture. In the validated v2 comparison, targeted Uzbek corpus supplementation increased retrieval recall from 39% to 98% (59 percentage points; *p* < 0.001; Cohen's *d* = 2.91). The observed overall difference between the compared embedding models was 7.5 percentage points (Cohen's *d* = 0.31). These findings concern retrieval in this evaluation setting, not generated-answer quality or all low-resource languages.
+This project reports evidence from a 400-row pilot bilingual retrieval benchmark in English and Uzbek across governance, history, institutions, and culture. In the historical v2 comparison, targeted Uzbek corpus supplementation increased retrieval recall from 39% to 98% (59 percentage points; *p* < 0.001; standardized effect withdrawn). The observed overall difference between the compared embedding models was 7.5 percentage points (Cohen's *d* = 0.31). These findings concern retrieval in this evaluation setting, not generated-answer quality or all low-resource languages.
 
 ## Key Contributions
 
 1. **Pilot bilingual retrieval benchmark**: 400-item evaluation set (`manual_eval_v5`) with difficulty, quality flags, and source titles
 
-2. **Empirical demonstration**: Uzbek recall improved from 39% to 98% through corpus supplementation (p < 0.001, d = 2.91)
+2. **Empirical demonstration**: Uzbek recall improved from 39% to 98% through corpus supplementation (p < 0.001, standardized effect withdrawn)
 
 3. **English gap analysis**: Identified 74 missing English documents (37% gap), with weakest coverage in history (40%) and institutions (32%)
 
@@ -61,7 +63,7 @@ This project reports evidence from a 400-row pilot bilingual retrieval benchmark
 
 | Comparison | Metric | Difference | 95% CI | p-value | Cohen's d |
 |------------|--------|------------|--------|---------|-----------|
-| Baseline vs UZ supp v2 | UZ recall | +59.0% | [52.1%, 65.9%] | <0.001*** | 2.91 |
+| Baseline vs UZ supp v2 | UZ recall | +59.0% | [52.1%, 65.9%] | <0.001*** | withdrawn |
 | Baseline vs UZ supp v2 | Overall recall | +29.5% | [23.8%, 35.2%] | <0.001*** | 1.45 |
 | mpnet vs e5-large | Overall recall | +7.5% | [1.2%, 13.8%] | 0.020* | 0.31 |
 | BM25 vs Vector | UZ recall | +24.0% | [18.1%, 29.9%] | <0.001*** | 0.98 |
@@ -97,7 +99,7 @@ This project reports evidence from a 400-row pilot bilingual retrieval benchmark
 - Institutions: 96.0%
 - Culture: 100.0%
 
-**Interpretation:** Uzbek supplementation produced gains across history, institutions, and culture in this evaluation setting. The absolute improvement was 59 percentage points (Cohen's *d* = 2.91).
+**Interpretation:** Uzbek supplementation produced gains across history, institutions, and culture in this evaluation setting. The absolute improvement was 59 percentage points (standardized effect withdrawn).
 
 ## Per-Domain Analysis
 
@@ -228,7 +230,7 @@ This project reports evidence from a 400-row pilot bilingual retrieval benchmark
 
 ## Conclusion
 
-This project provides evidence that corpus coverage was an important retrieval constraint in this English-Uzbek evaluation setting. Targeted Uzbek corpus supplementation produced a 59-percentage-point gain (Cohen's *d* = 2.91), while the compared embedding models differed by 7.5 percentage points overall (Cohen's *d* = 0.31).
+This project provides evidence that corpus coverage was an important retrieval constraint in this English-Uzbek evaluation setting. Targeted Uzbek corpus supplementation produced a 59-percentage-point gain (standardized effect withdrawn), while the compared embedding models differed by 7.5 percentage points overall (Cohen's *d* = 0.31).
 
  Within the same population, reported supplementation gains were 29.5 percentage points overall and 59 points for Uzbek; embedding-model gains were 7.5 points overall and 14 points for Uzbek.
 
