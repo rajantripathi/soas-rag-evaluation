@@ -1,0 +1,11 @@
+cff-version: 1.2.0
+message: "To cite the cross-script ranking release, use the following metadata."
+type: dataset
+title: "Uzbek Latin and Cyrillic source retrieval"
+authors:
+  - family-names: Tripathi
+    given-names: Rajan Prasad
+version: "0.1.0"
+url: "https://github.com/rajantripathi/soas-rag-evaluation/releases/tag/cross-script-v0.1.0"
+repository-code: "https://github.com/rajantripathi/soas-rag-evaluation"
+abstract: "Saved rankings, configurations and an offline metric verifier for two silver-standard Uzbek source retrieval experiments. See RIGHTS.md for component-specific licences and attribution."

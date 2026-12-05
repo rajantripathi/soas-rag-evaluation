@@ -11,6 +11,10 @@
 
 Historical reports describe targeted Uzbek corpus supplementation increasing source-document retrieval from **39% to 98%** on the 100 Uzbek items in the historical v2 evaluation. The supplementation deliberately added evaluation-linked sources missing from the corpus. This is evidence of coverage repair on a known evaluation set; generalisation to unseen questions requires a held-out study.
 
+## Uzbek cross-script research
+
+A separate release examines Uzbek Latin and Cyrillic source retrieval. Its offline verifier recalculates metrics from saved rankings. Fresh model reproduction and independent human validation remain outstanding. [Research release and citation](research/cross-script/README.md)
+
 ## New reproducible local experiment
 
 The [frozen-corpus pilot](research_outputs/reproducible_pilot/README.md) now provides a new experiment with **196 resolved source targets and 2,000 background articles**, pinned Wikipedia revisions, public predictions, and independently checked metrics. On original questions, complete-corpus Hit@3 is 100% for both E5 prefix variants; BM25 scores 99% for English and 92.7% for Uzbek. These near-ceiling results expose the limits of this small target-aware candidate pool. They do not reproduce the historical corpus or establish performance on unseen sources.
